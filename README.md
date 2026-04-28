@@ -105,19 +105,7 @@ The app supports:
 - **Single prediction** — fill in the 6 features and get an instant churn probability
 - **Batch prediction** — upload a `.csv` or `.xlsx` file and download the results enriched with `Churn_Prediction` and `Churn_Probability` columns
 
----
 
-## CLI Prediction
-
-```bash
-cd src
-python predict.py <FavoriteSeason_Automne> <Frequency> <PreferredMonth> <FirstPurchaseDaysAgo> <TotalTransactions> <MonetaryTotal>
-
-# Example
-python predict.py 1 12 3 365 20 5000.0
-```
-
----
 
 ## Model
 
@@ -131,25 +119,7 @@ python predict.py 1 12 3 365 20 5000.0
 | CV strategy | Stratified 5-Fold |
 
 
-## Requirements
 
-```
-flask
-joblib
-pandas
-numpy
-scikit-learn
-imbalanced-learn
-xgboost
-optuna
-openpyxl
-statsmodels
-matplotlib
-seaborn
-ipaddress
-```
-
-Generate the pinned file with:
 
 ```bash
 pip freeze > requirements.txt
