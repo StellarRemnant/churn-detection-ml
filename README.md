@@ -120,7 +120,3 @@ The app supports:
 
 
 
-
-```bash
-pip freeze > requirements.txt
-```
