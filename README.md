@@ -130,28 +130,6 @@ python predict.py 1 12 3 365 20 5000.0
 | Imputer | Median imputation |
 | CV strategy | Stratified 5-Fold |
 
-**Test set performance:**
-
-| Metric | Score |
-|---|---|
-| Accuracy | 0.9029 |
-| ROC-AUC | 0.9674 |
-| Recall (Churn) | 0.9107 |
-| F1 (Churn) | 0.8618 |
-| F2 (Churn) | 0.8905 |
-
-### Features used
-
-| Feature | Description |
-|---|---|
-| `FavoriteSeason_Automne` | Whether the customer's favourite season is Autumn (0/1) |
-| `Frequency` | Number of purchase sessions |
-| `PreferredMonth` | Month with the highest purchase activity (1–12) |
-| `FirstPurchaseDaysAgo` | Days since first purchase |
-| `TotalTransactions` | Total number of transactions |
-| `MonetaryTotal` | Total amount spent (£) |
-
----
 
 ## Requirements
 
