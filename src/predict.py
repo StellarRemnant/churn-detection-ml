@@ -17,8 +17,8 @@ def predict(vector):
 if __name__ == "__main__":
     # Usage: python predict.py 1 12 3 365 20 5000.0
     # Args : FavoriteSeason_Automne Frequency PreferredMonth FirstPurchaseDaysAgo TotalTransactions MonetaryTotal
-    if len(sys.argv) != 7:
-        print("Expected 6 values: FavoriteSeason_Automne Frequency PreferredMonth FirstPurchaseDaysAgo TotalTransactions MonetaryTotal")
+    if len(sys.argv) != 5:
+        print("Expected 4 values: AvgDaysBetweenPurchases TotalTransactions FavoriteSeason_Automne FirstPurchaseDaysAgo")
         sys.exit(1)
 
     vector = [float(x) for x in sys.argv[1:]]

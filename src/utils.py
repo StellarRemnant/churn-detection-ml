@@ -280,22 +280,18 @@ def is_private_ip(ip):
     except:
         return None
 
-
 def validate_input(vector):
-    if vector[0] not in (0, 1):
-        print("FavoriteSeason_Automne must be 0 or 1")
+    if vector[0] <0:
+        print("AvgDaysBetweenPurchases mudt be >= 0")
         return False
     if vector[1] <= 0:
-        print("Frequency must be > 0")
+        print("TotalTransactions must be > 0")
         return False
-    if not (1 <= vector[2] <= 12):
-        print("PreferredMonth must be between 1 and 12")
+    if vector[2] not in (0, 1):
+        print("FavoriteSeason_Automne must be 0 or 1")
         return False
     if vector[3] <= 0:
         print("FirstPurchaseDaysAgo must be > 0")
-        return False
-    if vector[4] != int(vector[4]):
-        print("TotalTransactions must be an integer")
         return False
     return True
 
